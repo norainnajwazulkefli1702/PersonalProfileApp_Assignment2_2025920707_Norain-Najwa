@@ -1,0 +1,304 @@
+
+/* ==============================
+   GENERAL PAGE DESIGN
+================================ */
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    background-color: #F8C8DC;
+    font-family: Arial, sans-serif;
+    color: #5C4033;
+}
+
+/* ==============================
+   MAIN CONTAINER
+================================ */
+
+.container {
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #FFFAF5;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(92, 64, 51, 0.12);
+}
+
+/* ==============================
+   HEADING
+================================ */
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #5C4033;
+    font-size: 28px;
+    text-align: center;
+}
+
+.description {
+    margin-bottom: 25px;
+    color: #806D65;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ==============================
+   FORM
+================================ */
+
+form {
+    width: 100%;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #5C4033;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ==============================
+   TEXT INPUT
+================================ */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    background-color: #FFFFFF;
+    color: #5C4033;
+    border: 1px solid #E3D5D0;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #B5A6A0;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #B76E79;
+    box-shadow: 0 0 4px rgba(183, 110, 121, 0.2);
+}
+
+/* ==============================
+   PROGRAM DROPDOWN
+================================ */
+
+select[name="program"] {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 12px;
+    background-color: #FFFFFF;
+    color: #806D65;
+    border: 1px solid #E3D5D0;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ==============================
+   HOBBIES DROPDOWN
+================================ */
+
+.hobby-dropdown {
+    position: relative;
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* Hobbies Button */
+
+button.hobby-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 12px;
+    background-color: #FFFFFF !important;
+    color: #806D65 !important;
+    border: 1px solid #E3D5D0 !important;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+button.hobby-toggle:hover {
+    background-color: #FFF5F7 !important;
+    border-color: #B76E79 !important;
+}
+
+/* Dropdown Arrow */
+
+#hobbyArrow {
+    font-size: 11px;
+    color: #806D65 !important;
+}
+
+/* Hobbies List */
+
+.hobby-list {
+    box-sizing: border-box;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: #FFFFFF;
+    border: 1px solid #E3D5D0;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    padding: 8px;
+}
+
+/* Individual Hobby */
+
+.hobby-list label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: normal;
+    color: #5C4033;
+    cursor: pointer;
+}
+
+.hobby-list label:hover {
+    background-color: #FFF0F4;
+    border-radius: 6px;
+}
+
+/* Checkbox */
+
+.hobby-list input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    accent-color: #B76E79;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Hobbies Instruction */
+
+.hint {
+    margin-top: 8px;
+    margin-bottom: 15px;
+    color: #806D65;
+    font-size: 12px;
+}
+
+/* ==============================
+   SELF INTRODUCTION
+================================ */
+
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 110px;
+    padding: 12px;
+    background-color: #FFFFFF;
+    color: #5C4033;
+    border: 1px solid #E3D5D0;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    resize: vertical;
+}
+
+/* ==============================
+   SUBMIT BUTTON - MAIN FORM
+================================ */
+
+form button[type="submit"]:not(#searchButton) {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #B76E79;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button[type="submit"]:not(#searchButton):hover {
+    background-color: #96545F;
+}
+
+/* ==============================
+   SEARCH BUTTON - VIEW PROFILES
+================================ */
+
+.search-button-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+#searchProfileForm button#searchButton {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 130px !important;
+    min-width: 130px;
+    max-width: 130px;
+    margin: 0;
+    padding: 12px 20px;
+    background-color: #B76E79;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#searchProfileForm button#searchButton:hover {
+    background-color: #96545F;
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        margin: 10px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+}
